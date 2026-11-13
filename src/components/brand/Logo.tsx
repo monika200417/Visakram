@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { scrollToPageTop } from '../../utils/scrollToPageTop'
 import styles from './Logo.module.css'
 
 const LOGO_SRC = {
@@ -23,6 +24,7 @@ export function Logo({ variant = 'dark', className }: LogoProps) {
       to="/"
       className={[styles.logo, className].filter(Boolean).join(' ')}
       aria-label="Visakram Builders — home"
+      onClick={scrollToPageTop}
     >
       <img
         src={LOGO_SRC[variant]}
