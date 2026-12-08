@@ -30,15 +30,13 @@ function renderStart() {
 }
 
 describe('homepage closing — Chapters 12 and 14', () => {
-  it('renders both chapters as h2s, after Testimonials and in order', () => {
+  it('renders both chapters as h2s, in order', () => {
     renderHome()
-    const stories = screen.getByRole('heading', { level: 2, name: 'What our clients say.' })
     const local = screen.getByRole('heading', { level: 2, name: /^Building Across/ })
     const closing = screen.getByRole('heading', { level: 2, name: 'Let’s build what lasts.' })
 
     const follows = (a: Element, b: Element) =>
       Boolean(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING)
-    expect(follows(stories, local)).toBe(true)
     expect(follows(local, closing)).toBe(true)
     // the Start a Project chapter is not on the homepage
     expect(screen.queryByRole('heading', { name: 'Start your project.' })).not.toBeInTheDocument()

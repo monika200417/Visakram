@@ -114,14 +114,14 @@ describe('homepage — from plan to place', () => {
     expect(screen.getAllByRole('heading', { level: 1 })).toHaveLength(1)
   })
 
-  it('follows the Visakram Way chapter and comes before Testimonials', () => {
+  it('follows the Visakram Way chapter and comes before Local Presence', () => {
     renderHome()
     const headings = screen.getAllByRole('heading', { level: 2 }).map((el) => el.textContent)
     const wayIndex = headings.indexOf('The Visakram Way')
     const planIndex = headings.indexOf('Turning Land into Legacy.')
-    const testimonialsIndex = headings.indexOf('What our clients say.')
+    const localIndex = headings.indexOf('Building Across Andhra Pradesh.')
     expect(wayIndex).toBeGreaterThanOrEqual(0)
     expect(planIndex).toBeGreaterThan(wayIndex)
-    expect(testimonialsIndex).toBeGreaterThan(planIndex)
+    expect(localIndex).toBeGreaterThan(planIndex)
   })
 })

@@ -9,9 +9,9 @@ import { assertUniqueIdentifiers } from './validate'
  * said by, or is a picture of, a real client or a finished Visakram project. Five cards
  * borrow real project names and localities from Visakram's own list (`real: true`) — only
  * the name and locality are real; the person, role, quote and rating are invented. Three
- * cards are wholly invented (`real: false`). The section shows a visible preview note while
- * this is so. Replace this file's contents with approved client feedback before launch;
- * data/testimonials.ts is the older, empty collection of approved customer testimonials.
+ * cards are wholly invented (`real: false`). The section is therefore left off the homepage
+ * (src/pages/HomePage.tsx). Replace this file's contents with approved client feedback before
+ * showing it; data/testimonials.ts is the older, empty collection of approved customer testimonials.
  */
 export type ClientTestimonial = {
   id: string
