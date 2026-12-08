@@ -71,7 +71,7 @@
   overflow: hidden;
   margin-bottom: var(--space-2);
   border-radius: var(--radius-sm);
-  background: var(--color-stone);
+  background: var(--color-pale-blue-grey);
 }
 
 .collageTile img {

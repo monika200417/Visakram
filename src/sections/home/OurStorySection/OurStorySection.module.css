@@ -2,20 +2,20 @@
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  background: linear-gradient(180deg, var(--color-paper), var(--color-blush));
+  background: linear-gradient(180deg, var(--color-paper), var(--color-wash));
   padding-block: var(--space-9);
   border-top: 1px solid var(--color-border);
 }
 
-/* The Visakram logo as a watermark: one large mark centred behind the story, kept very faint with
-   opacity and blended into the cream with multiply. A background, not an image in the page. */
+/* The brand pattern: the monogram, large and faint, running off the side of the story. A
+   background, not an image in the page. */
 .section::before {
   content: '';
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: url('/assets/brand/visakram-logo-dark.svg') center / min(92%, 1100px) auto no-repeat;
-  opacity: 0.07;
+  background: url('/assets/brand/visakram-mark-navy.png') right -4rem center / auto 90% no-repeat;
+  opacity: 0.05;
   mix-blend-mode: multiply;
   pointer-events: none;
 }

@@ -19,8 +19,8 @@ Use predictable, purpose-communicating names — not camera filenames like
 `IMG_9382-final2.jpg`.
 
 ```
-brand/visakram-logo-dark.svg
-brand/visakram-logo-light.svg
+brand/visakram-horizontal-navy.png
+brand/visakram-horizontal-white.png
 
 projects/<project-slug>-hero.webp
 projects/<project-slug>-01.webp

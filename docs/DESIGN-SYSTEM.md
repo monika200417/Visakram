@@ -71,45 +71,43 @@ The palette is intentionally restrained and architectural.
 
 ### Core palette
 
-Visakram brand guidelines 2026, **palette option 1** (shared with the eagle landing demo). Implemented in `src/styles/tokens.css`.
+From the Visakram Builders brand guide. Implemented in `src/styles/tokens.css`.
 
 | Token | Value | Usage |
 |---|---|---|
-| `--color-ink` | `#2E2B28` | Khondalite — primary dark background / headings / body text |
-| `--color-charcoal` | `#3D3935` | Secondary dark surfaces |
-| `--color-paper` | `#F4ECDC` | Primary light background |
-| `--color-white` | `#FBF7EE` | Clean surfaces |
-| `--color-sandalwood` / `--color-stone` | `#E8DCC8` | Sandalwood — type on dark sections |
-| `--color-sandalwood-dim` | `#CDBFA6` | Hairlines and fine accents on dark |
-| `--color-bay` | `#4A6360` | Bay Slate — secondary: small labels and rules on light pages |
-| `--color-muted` | `#6B6258` | Secondary text |
-| `--color-lac` | `#C4441F` | Lac Red — the one accent: CTAs, active states, small graphic details |
-| `--color-lac-deep` | `#9C3216` | Accent hover / small accent text on light pages |
+| `--color-navy` / `--color-ink` | `#1B2351` | Primary: headings, buttons, accent, dark sections |
+| `--color-charcoal` | `#33373A` | Primary: body text |
+| `--color-pale-blue-grey` / `--color-on-dark` | `#DEE9ED` | Primary: type on dark, soft panels |
+| `--color-deep-blue` | `#1E3563` | Secondary: hover, small labels, second dark surface |
+| `--color-periwinkle` | `#9AAAD9` | Secondary: accents and quiet type on dark |
+| `--color-light-grey` | `#DBDBDB` | Secondary: rules |
+| `--color-paper` | `#F3F7F8` | Page ground (a tint of pale blue-grey) |
+| `--color-white` | `#FFFFFF` | Surfaces |
+| `--color-muted` | `#5B646C` | Secondary text |
 
-Lac Red is rationed — one accent at a time, never dominant. The earlier golden-hour (gold / neon orange) theme has been retired; the hero photography (`/assets/hero-mirage/*`) is still the golden-hour artwork until it is regenerated.
+Navy is the accent on light grounds. On navy or a dark overlay, use periwinkle or pale blue-grey for
+accents, because navy disappears there. The hero photography (`/assets/hero-mirage/*`) is still the
+golden-hour artwork.
 
 ### Dark experience
 
-**Current use:** the homepage chapters (Visakram Way, From Plan to Place, Testimonials, Closing) and the footer now use the light experience below, so every page shares one cream ground. The dark tokens remain for media-led sections that sit over footage (the Home Tour film), where a dark overlay is needed for legibility.
-
 ```text
-Background: #2E2B28
-Surface:    #3D3935
-Text:       #F4ECDC
-Muted:      #CDBFA6
-Border:     rgba(205, 191, 166, 0.30)
-Accent:     #C4441F
+Background: #1B2351
+Surface:    #1E3563
+Text:       #FFFFFF
+Muted:      #9AAAD9
+Border:     rgba(154, 170, 217, 0.30)
 ```
 
 ### Light experience
 
 ```text
-Background: #F4ECDC
-Surface:    #FBF7EE
-Text:       #2E2B28
-Muted:      #6B6258
-Border:     rgba(46, 43, 40, 0.18)
-Accent:     #C4441F
+Background: #F3F7F8
+Surface:    #FFFFFF
+Text:       #33373A
+Muted:      #5B646C
+Border:     rgba(27, 35, 81, 0.18)
+Accent:     #1B2351
 ```
 
 Do not introduce additional accent colors without a design reason.
@@ -122,12 +120,11 @@ Typography is one of the primary visual identities of the site.
 
 ### Type families
 
-> **Current decision (client request):** the whole site is set in **Josefin Sans**, the nearest
-> Google Font to the lettering of the Visakram logo (a geometric sans with pointed V, A and M and a
-> low x-height). All three tokens (`--font-display`, `--font-body`, `--font-mono` in
-> `src/styles/tokens.css`) point at it, and `index.html` loads only that family. The logo is an
-> image, so the exact typeface is not known: if the client names it, swap the three tokens and the
-> font link. The three roles below are the original system and are kept for reference.
+> **Current decision:** the brand guide names Codec Pro (Bold for headings). Its files need a
+> commercial licence from Zetafonts before they can ship with a site, so the whole site is set in
+> **Outfit**, a close free geometric sans. All three tokens (`--font-display`, `--font-body`,
+> `--font-mono` in `src/styles/tokens.css`) point at it, and `index.html` loads only that family.
+> The three roles below are the original system and are kept for reference.
 
 **Display / Editorial — Bitter**
 

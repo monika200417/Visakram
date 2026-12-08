@@ -97,11 +97,11 @@
 /* Stages the line has not reached yet: quieter marker and numeral only. */
 .stage[data-state='pending']::before {
   background: var(--color-bg);
-  border-color: var(--color-stone);
+  border-color: var(--color-pale-blue-grey);
 }
 
 .stage[data-state='pending'] .index {
-  color: var(--color-stone);
+  color: var(--color-pale-blue-grey);
 }
 
 .stage[data-state='active'] .meta {

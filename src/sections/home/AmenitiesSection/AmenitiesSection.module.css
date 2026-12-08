@@ -1,5 +1,5 @@
 .section {
-  background: linear-gradient(180deg, var(--color-paper), var(--color-blush));
+  background: linear-gradient(180deg, var(--color-paper), var(--color-wash));
   padding-block: var(--space-9);
   border-top: 1px solid var(--color-border);
 }
@@ -38,7 +38,7 @@
   border: 1px solid var(--color-border);
   border-top: 3px solid var(--color-accent-strong);
   border-radius: 6px;
-  background: rgb(255 252 245 / 70%);
+  background: rgb(248 250 252 / 70%);
   transition:
     transform var(--motion-editorial) var(--ease-standard),
     box-shadow var(--motion-editorial) var(--ease-standard);
@@ -46,7 +46,7 @@
 
 .tile:hover {
   transform: translateY(-4px);
-  box-shadow: 0 14px 30px rgb(46 43 40 / 12%);
+  box-shadow: 0 14px 30px rgb(27 35 81 / 12%);
 }
 
 /* The tile's own picture, faint under the cream until the tile is hovered. */
@@ -93,9 +93,9 @@
 /* Over the clear picture the name has no backing, just a light shine around the letters so it stays readable. */
 .tile:hover .name {
   text-shadow:
-    0 0 2px rgb(255 252 245 / 100%),
-    0 0 8px rgb(255 252 245 / 95%),
-    0 0 18px rgb(255 252 245 / 85%);
+    0 0 2px rgb(248 250 252 / 100%),
+    0 0 8px rgb(248 250 252 / 95%),
+    0 0 18px rgb(248 250 252 / 85%);
 }
 
 @media (min-width: 768px) {

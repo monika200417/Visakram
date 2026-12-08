@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { GOLD, ORANGE, starPaletteFor } from '../../src/components/cursor/starPalette'
+import { ON_DARK, ON_LIGHT, starPaletteFor } from '../../src/components/cursor/starPalette'
 
 function el(html: string): HTMLElement {
   const host = document.createElement('div')
@@ -9,41 +9,43 @@ function el(html: string): HTMLElement {
 }
 
 describe('cursor star palette', () => {
-  it('is Visakram orange only over the cream ground', () => {
-    expect(starPaletteFor(null)).toBe(ORANGE)
-    expect(starPaletteFor(el('<p style="background-color: rgb(244, 236, 220)">text</p>'))).toBe(
-      ORANGE,
+  it('is navy only over the light ground', () => {
+    expect(starPaletteFor(null)).toBe(ON_LIGHT)
+    expect(starPaletteFor(el('<p style="background-color: rgb(243, 247, 248)">text</p>'))).toBe(
+      ON_LIGHT,
     )
     // an element with no background of its own takes the ground behind it
-    const inner = el('<section style="background-color: #f4ecdc"><p>text</p></section>')
-    expect(starPaletteFor(inner.querySelector('p'))).toBe(ORANGE)
-    for (const color of ORANGE.colors) expect(color).toBe('#C4441F')
+    const inner = el('<section style="background-color: #f3f7f8"><p>text</p></section>')
+    expect(starPaletteFor(inner.querySelector('p'))).toBe(ON_LIGHT)
+    for (const color of ON_LIGHT.colors) expect(color).toBe('#1B2351')
   })
 
-  it('is gold over a dark ground, photographs, video and canvas', () => {
-    expect(starPaletteFor(el('<div style="background-color: rgb(46, 43, 40)">x</div>'))).toBe(GOLD)
-    expect(starPaletteFor(el('<img alt="" src="/x.jpg" />'))).toBe(GOLD)
-    expect(starPaletteFor(el('<video></video>'))).toBe(GOLD)
-    expect(starPaletteFor(el('<canvas></canvas>'))).toBe(GOLD)
+  it('is pale over a dark ground, photographs, video and canvas', () => {
+    expect(starPaletteFor(el('<div style="background-color: rgb(27, 35, 81)">x</div>'))).toBe(
+      ON_DARK,
+    )
+    expect(starPaletteFor(el('<img alt="" src="/x.jpg" />'))).toBe(ON_DARK)
+    expect(starPaletteFor(el('<video></video>'))).toBe(ON_DARK)
+    expect(starPaletteFor(el('<canvas></canvas>'))).toBe(ON_DARK)
     // a photograph inside a cream section is still a photograph
     const card = el(
-      '<section style="background-color: #f4ecdc"><img alt="" src="/x.jpg" /></section>',
+      '<section style="background-color: #f3f7f8"><img alt="" src="/x.jpg" /></section>',
     )
-    expect(starPaletteFor(card.querySelector('img'))).toBe(GOLD)
+    expect(starPaletteFor(card.querySelector('img'))).toBe(ON_DARK)
   })
 
   it('lets a section pin its own stars, as the hero does', () => {
     const hero = el(
-      '<section data-stars="gold" style="background-color: #e8dcc8"><p>x</p></section>',
+      '<section data-stars="on-dark" style="background-color: #dee9ed"><p>x</p></section>',
     )
-    expect(starPaletteFor(hero.querySelector('p'))).toBe(GOLD)
+    expect(starPaletteFor(hero.querySelector('p'))).toBe(ON_DARK)
     const pinnedOrange = el(
-      '<section data-stars="orange" style="background-color: #111"><p>x</p></section>',
+      '<section data-stars="on-light" style="background-color: #111"><p>x</p></section>',
     )
-    expect(starPaletteFor(pinnedOrange.querySelector('p'))).toBe(ORANGE)
+    expect(starPaletteFor(pinnedOrange.querySelector('p'))).toBe(ON_LIGHT)
   })
 
-  it('makes orange stars more solid than gold ones, so they read on cream', () => {
-    expect(ORANGE.opacity).toBeGreaterThan(GOLD.opacity)
+  it('makes navy stars more solid than pale ones, so they read on the light ground', () => {
+    expect(ON_LIGHT.opacity).toBeGreaterThan(ON_DARK.opacity)
   })
 })

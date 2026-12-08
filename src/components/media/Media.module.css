@@ -20,7 +20,7 @@
 .skeleton {
   position: absolute;
   inset: 0;
-  background: var(--color-stone);
+  background: var(--color-pale-blue-grey);
   animation: media-breathe 1.8s ease-in-out infinite;
 }
 

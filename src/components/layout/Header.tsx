@@ -76,18 +76,18 @@ export function Header() {
         >
           <span className={styles.mark}>
             <img
-              src="/assets/brand/visakram-builders-white.svg"
+              src="/assets/brand/visakram-horizontal-white.png"
               alt="Visakram Builders"
-              className={styles.markGold}
-              width={1304}
-              height={581}
+              className={styles.markLight}
+              width={917}
+              height={220}
             />
             <img
-              src="/assets/brand/visakram-logo-dark.svg"
+              src="/assets/brand/visakram-horizontal-navy.png"
               alt=""
               className={styles.markDark}
-              width={1323}
-              height={594}
+              width={917}
+              height={220}
             />
           </span>
         </Link>

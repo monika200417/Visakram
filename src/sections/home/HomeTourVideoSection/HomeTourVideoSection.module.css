@@ -13,7 +13,7 @@
  * next) and `data-active` on each chapter and these transitions do the rest.
  */
 .section {
-  --tour-line: var(--color-lac);
+  --tour-line: var(--color-accent);
 
   background: var(--color-paper);
   color: var(--color-ink);
@@ -236,9 +236,9 @@
   background: radial-gradient(
     circle,
     #fff 0 16%,
-    #ffe08a 17% 34%,
-    #d4a017 35% 70%,
-    #a87408 71% 100%
+    #b0c8d9 17% 34%,
+    #3553b6 35% 70%,
+    #283e88 71% 100%
   );
   clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%);
 }
@@ -311,7 +311,7 @@
   display: block;
   padding-bottom: 0.4em;
   clip-path: inset(-40px -40px 0 -40px);
-  color: var(--color-lac-deep);
+  color: var(--color-accent-strong);
   font-weight: 700;
 }
 
@@ -461,7 +461,7 @@
 .section[data-mode='still'] .chapter {
   grid-area: auto;
   text-shadow: none;
-  border-top: 1px solid rgb(46 43 40 / 18%);
+  border-top: 1px solid rgb(27 35 81 / 18%);
   padding-top: var(--space-3);
 }
 

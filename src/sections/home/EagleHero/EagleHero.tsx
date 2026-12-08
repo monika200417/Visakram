@@ -135,7 +135,7 @@ export function EagleHero() {
         className={styles.hero}
         data-hero
         data-phase={landed ? 'landed' : 'flight'}
-        data-stars="gold"
+        data-stars="on-dark"
         data-still={reducedMotion ? 'true' : undefined}
         aria-label="Visakram Builders"
       >

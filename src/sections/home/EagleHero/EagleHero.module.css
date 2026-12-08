@@ -21,13 +21,13 @@
   height: 100svh;
   min-height: 600px;
   overflow: hidden;
-  background: var(--color-sandalwood);
+  background: var(--color-on-dark);
 
   /* the copy's ink: Khondalite over the daylight sky (light type over the dark veil on small screens) */
   --copy-ink: var(--color-ink);
-  --copy-ink-soft: rgb(46 43 40 / 70%);
-  --copy-ink-body: rgb(46 43 40 / 86%);
-  --copy-rule: rgb(46 43 40 / 40%);
+  --copy-ink-soft: rgb(27 35 81 / 70%);
+  --copy-ink-body: rgb(27 35 81 / 86%);
+  --copy-rule: rgb(27 35 81 / 40%);
 }
 
 /* A soft sandalwood fade under the transparent header, so its ink always reads against bright sky and cloud. */
@@ -40,9 +40,9 @@
   pointer-events: none;
   background: linear-gradient(
     180deg,
-    rgb(244 236 220 / 80%) 0%,
-    rgb(244 236 220 / 40%) 46%,
-    rgb(244 236 220 / 0%) 100%
+    rgb(243 247 248 / 80%) 0%,
+    rgb(243 247 248 / 40%) 46%,
+    rgb(243 247 248 / 0%) 100%
   );
 }
 
@@ -175,7 +175,7 @@
 .eyebrowRule {
   width: 18px;
   height: 1px;
-  background: var(--color-lac);
+  background: var(--color-accent);
 }
 
 .headline {
@@ -196,13 +196,13 @@
 .white {
   color: #fff;
   text-shadow:
-    0 1px 2px rgb(24 20 14 / 50%),
-    0 2px 14px rgb(24 20 14 / 32%);
+    0 1px 2px rgb(16 17 22 / 50%),
+    0 2px 14px rgb(16 17 22 / 32%);
 }
 
-/* "today" and "Build": the Visakram orange (Lac Red) */
+/* "today" and "Build": brand navy */
 .accent {
-  color: var(--color-lac);
+  color: var(--color-accent);
 }
 
 .supporting {
@@ -283,8 +283,8 @@
 
 .arrowLabel,
 .arrowDot {
-  background: var(--color-lac);
-  box-shadow: 0 14px 30px -14px rgb(196 68 31 / 70%);
+  background: var(--color-accent);
+  box-shadow: 0 14px 30px -14px rgb(27 35 81 / 70%);
 }
 
 .arrowLabel {
@@ -357,7 +357,7 @@
 }
 
 .arrowBtn:focus-visible {
-  outline: 2px solid var(--color-lac);
+  outline: 2px solid var(--color-accent);
   outline-offset: 4px;
   border-radius: 999px;
 }
@@ -367,10 +367,32 @@
 @media (max-width: 767px) {
   /* The eagle sits behind the copy on a phone, so the copy gets a dark veil and light type. */
   .hero {
-    --copy-ink: var(--color-sandalwood);
-    --copy-ink-soft: rgb(232 220 200 / 80%);
-    --copy-ink-body: rgb(232 220 200 / 92%);
-    --copy-rule: rgb(232 220 200 / 55%);
+    --copy-ink: var(--color-on-dark);
+    --copy-ink-soft: rgb(222 233 237 / 80%);
+    --copy-ink-body: rgb(222 233 237 / 92%);
+    --copy-rule: rgb(222 233 237 / 55%);
+  }
+
+  /* navy would vanish into the veil: periwinkle words and a pale button instead */
+  .accent {
+    color: var(--color-periwinkle);
+  }
+
+  .eyebrowRule {
+    background: var(--color-periwinkle);
+  }
+
+  .arrowBtn {
+    color: var(--color-navy);
+  }
+
+  .arrowLabel,
+  .arrowDot {
+    background: var(--color-on-dark);
+  }
+
+  .arrowBtn:focus-visible {
+    outline-color: var(--color-on-dark);
   }
 
   .hero::after {
@@ -382,9 +404,9 @@
     pointer-events: none;
     background: linear-gradient(
       0deg,
-      rgb(46 43 40 / 88%) 0%,
-      rgb(46 43 40 / 70%) 55%,
-      rgb(46 43 40 / 0%) 100%
+      rgb(27 35 81 / 88%) 0%,
+      rgb(27 35 81 / 70%) 55%,
+      rgb(27 35 81 / 0%) 100%
     );
   }
 
@@ -460,7 +482,7 @@
 }
 
 .door:focus-visible {
-  outline: 2px solid var(--color-lac);
+  outline: 2px solid var(--color-accent);
   outline-offset: 4px;
 }
 

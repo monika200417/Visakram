@@ -3,8 +3,8 @@ import { scrollToPageTop } from '../../utils/scrollToPageTop'
 import styles from './Logo.module.css'
 
 const LOGO_SRC = {
-  dark: '/assets/brand/visakram-logo-dark.svg',
-  light: '/assets/brand/visakram-builders-white.svg',
+  dark: '/assets/brand/visakram-horizontal-navy.png',
+  light: '/assets/brand/visakram-horizontal-white.png',
 } as const
 
 type LogoProps = {
@@ -14,9 +14,8 @@ type LogoProps = {
 }
 
 /**
- * Client-supplied brand mark (see brand-source/README.md for provenance).
- * Referenced from public/ by URL, never re-imported as a module, never
- * recreated in CSS, never rasterized — the SVG files are used as-is.
+ * The Visakram Builders logo, cut from the artwork in the brand guide. The guide allows no
+ * redrawing, recolouring outside its colourways, effects or distortion.
  */
 export function Logo({ variant = 'dark', className }: LogoProps) {
   return (
@@ -26,12 +25,7 @@ export function Logo({ variant = 'dark', className }: LogoProps) {
       aria-label="Visakram Builders — home"
       onClick={scrollToPageTop}
     >
-      <img
-        src={LOGO_SRC[variant]}
-        alt="Visakram Builders"
-        width={variant === 'light' ? 1304 : 1323}
-        height={variant === 'light' ? 581 : 594}
-      />
+      <img src={LOGO_SRC[variant]} alt="Visakram Builders" width={917} height={220} />
     </Link>
   )
 }

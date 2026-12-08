@@ -97,15 +97,15 @@
   overflow: hidden;
   /* an arch: a doorway or window head, round at the top, square at the foot */
   border-radius: calc(var(--card-w) / 2) calc(var(--card-w) / 2) var(--radius-md) var(--radius-md);
-  background: var(--color-charcoal);
+  background: var(--color-deep-blue);
   color: #fff;
   transform: rotateY(calc(var(--i) * 120deg)) translateZ(var(--radius));
   /* a card seen from behind is not drawn: the ring reads as cards turning toward you */
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
   box-shadow:
-    0 24px 48px -26px rgb(46 43 40 / 55%),
-    0 0 30px -10px rgb(212 175 55 / 50%);
+    0 24px 48px -26px rgb(27 35 81 / 55%),
+    0 0 30px -10px rgb(79 104 188 / 50%);
 }
 
 /* The golden border: a gradient ring drawn inside the card's edge (the gradient shows only in the
@@ -120,13 +120,13 @@
   border-radius: inherit;
   background: linear-gradient(
     115deg,
-    #7a5a14 0%,
-    #c9a032 22%,
-    #f6e3a1 36%,
-    #fff8dc 44%,
-    #f6e3a1 52%,
-    #c9a032 68%,
-    #7a5a14 100%
+    #23346b 0%,
+    #4961b2 22%,
+    #b9cfde 36%,
+    #e7eff4 44%,
+    #b9cfde 52%,
+    #4961b2 68%,
+    #23346b 100%
   );
   background-size: 260% 100%;
   background-position: 100% 0;
@@ -171,9 +171,9 @@
   inset: 0;
   background: linear-gradient(
     180deg,
-    rgb(46 43 40 / 8%) 0%,
-    rgb(46 43 40 / 30%) 45%,
-    rgb(46 43 40 / 82%) 100%
+    rgb(27 35 81 / 8%) 0%,
+    rgb(27 35 81 / 30%) 45%,
+    rgb(27 35 81 / 82%) 100%
   );
 }
 
@@ -181,7 +181,7 @@
 .tint {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgb(196 68 31 / 78%) 0%, var(--color-lac) 100%);
+  background: linear-gradient(180deg, rgb(27 35 81 / 78%) 0%, var(--color-accent) 100%);
   opacity: 0;
   transition: opacity 520ms var(--ease-standard);
 }
@@ -223,7 +223,7 @@
   line-height: 1;
   letter-spacing: -0.02em;
   font-variant-numeric: tabular-nums;
-  text-shadow: 0 2px 18px rgb(46 43 40 / 40%);
+  text-shadow: 0 2px 18px rgb(27 35 81 / 40%);
 }
 
 .label {

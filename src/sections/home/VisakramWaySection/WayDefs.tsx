@@ -29,14 +29,14 @@ export function WayDefs() {
 
         {/* Metals */}
         <linearGradient id="way-brass" x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0" stopColor="#8c8170" />
-          <stop offset="0.45" stopColor="#f4ecdc" />
-          <stop offset="1" stopColor="#a89d86" />
+          <stop offset="0" stopColor="#747988" />
+          <stop offset="0.45" stopColor="#f3f7f8" />
+          <stop offset="1" stopColor="#8b91a3" />
         </linearGradient>
         <linearGradient id="way-copper" x1="0" y1="0" x2="1" y2="0">
-          <stop offset="0" stopColor="#c4441f" />
-          <stop offset="0.5" stopColor="#c4441f" />
-          <stop offset="1" stopColor="#c4441f" />
+          <stop offset="0" stopColor="#1b2351" />
+          <stop offset="0.5" stopColor="#1b2351" />
+          <stop offset="1" stopColor="#1b2351" />
         </linearGradient>
 
         {/* Light */}
@@ -49,25 +49,25 @@ export function WayDefs() {
           <stop offset="1" stopColor="#000" stopOpacity="0" />
         </linearGradient>
         <linearGradient id="way-reflect" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#f4ecdc" stopOpacity="0" />
-          <stop offset="0.5" stopColor="#f4ecdc" stopOpacity="0.38" />
-          <stop offset="1" stopColor="#f4ecdc" stopOpacity="0" />
+          <stop offset="0" stopColor="#f3f7f8" stopOpacity="0" />
+          <stop offset="0.5" stopColor="#f3f7f8" stopOpacity="0.38" />
+          <stop offset="1" stopColor="#f3f7f8" stopOpacity="0" />
         </linearGradient>
         <radialGradient id="way-warm" cx="0.5" cy="0.5" r="0.5">
-          <stop offset="0" stopColor="#e8dcc8" stopOpacity="0.8" />
-          <stop offset="1" stopColor="#e8dcc8" stopOpacity="0" />
+          <stop offset="0" stopColor="#dee9ed" stopOpacity="0.8" />
+          <stop offset="1" stopColor="#dee9ed" stopOpacity="0" />
         </radialGradient>
         <linearGradient id="way-interior" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#4a4540" />
-          <stop offset="1" stopColor="#181614" />
+          <stop offset="0" stopColor="#424349" />
+          <stop offset="1" stopColor="#151517" />
         </linearGradient>
         <linearGradient id="way-lit" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#f4ecdc" stopOpacity="0.95" />
-          <stop offset="1" stopColor="#cdbfa6" stopOpacity="0.85" />
+          <stop offset="0" stopColor="#f3f7f8" stopOpacity="0.95" />
+          <stop offset="1" stopColor="#9aaad9" stopOpacity="0.85" />
         </linearGradient>
         <linearGradient id="way-ground" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#24211e" />
-          <stop offset="1" stopColor="#161412" />
+          <stop offset="0" stopColor="#1f2023" />
+          <stop offset="1" stopColor="#131315" />
         </linearGradient>
 
         {/* Generated material textures */}
@@ -96,7 +96,7 @@ export function WayDefs() {
           />
         </pattern>
         <pattern id="way-hatch" width="8" height="8" patternUnits="userSpaceOnUse">
-          <path d="M0 8 L8 0" stroke="rgb(244 236 220 / 22%)" strokeWidth="1" />
+          <path d="M0 8 L8 0" stroke="rgb(243 247 248 / 22%)" strokeWidth="1" />
         </pattern>
       </defs>
     </svg>

@@ -49,10 +49,10 @@ export function CinematicHero() {
           <div className={styles.ctaInner}>
             <div data-layer="logo" className={styles.logo}>
               <img
-                src="/assets/brand/visakram-builders-white.svg"
+                src="/assets/brand/visakram-horizontal-white.png"
                 alt="Visakram Builders"
-                width={1304}
-                height={581}
+                width={917}
+                height={220}
               />
             </div>
             <h2 className={styles.ctaHeading}>Build what lasts</h2>
@@ -65,7 +65,7 @@ export function CinematicHero() {
               <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
                 <path
                   d="M2 6.5h9M8 3l3.5 3.5L8 10"
-                  stroke="rgba(232,220,200,0.8)"
+                  stroke="rgba(222,233,237,0.8)"
                   strokeWidth="1.3"
                   strokeLinecap="round"
                   strokeLinejoin="round"

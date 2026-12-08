@@ -16,7 +16,7 @@
 
 /* The open mobile menu is a modal state: the bar takes the ivory of its panel so the two read as one. */
 .header[data-menu-open] {
-  background: rgb(244 236 220);
+  background: rgb(243 247 248);
   color: var(--header-ink);
 }
 
@@ -179,19 +179,18 @@
 }
 
 .mark {
-  /* the logo is cropped above its small slogan line, so it is about 2.23 times as wide as it is tall;
-     41px / 51px keep the name the same size as before */
-  --mark-h: 41px;
+  /* the horizontal logo is about 4.17 times as wide as it is tall */
+  --mark-h: 34px;
 
   position: relative;
   display: block;
   height: var(--mark-h);
-  width: calc(var(--mark-h) * 2.23);
+  width: calc(var(--mark-h) * 4.17);
   transform-origin: left center;
   animation: mark-reveal 700ms var(--ease-enter) both;
 }
 
-.markGold,
+.markLight,
 .markDark {
   position: absolute;
   inset: 0;
@@ -201,8 +200,8 @@
   transition: opacity var(--motion-editorial) var(--ease-standard);
 }
 
-/* The ivory bar shows the dark mark; over the hero the gold one. */
-.markGold {
+/* The light bar shows the navy logo; over the hero the white one. */
+.markLight {
   opacity: 0;
 }
 
@@ -223,7 +222,7 @@
 
 @media (min-width: 1024px) {
   .mark {
-    --mark-h: 51px;
+    --mark-h: 42px;
   }
 }
 
@@ -235,7 +234,7 @@
 
 /* --- A faint light halo behind the black type, so it reads over any picture ------------- */
 .header .link {
-  text-shadow: 0 1px 8px rgb(244 236 220 / 70%);
+  text-shadow: 0 1px 8px rgb(243 247 248 / 70%);
 }
 
 /* The semi-opaque navigation bar: cream, a little see-through, softly blurred, with a hairline under
@@ -248,7 +247,7 @@
 }
 
 .header[data-solid='true'] {
-  box-shadow: 0 1px 0 rgb(46 43 40 / 10%);
+  box-shadow: 0 1px 0 rgb(27 35 81 / 10%);
 }
 
 /* The tint and the blur are drawn by a layer behind the header's content, not by the header itself: a
@@ -259,7 +258,7 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: rgb(244 236 220 / 82%);
+  background: rgb(243 247 248 / 82%);
   -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
   opacity: 0;
@@ -273,5 +272,5 @@
 
 /* The call to action is solid neon over any ground, so it never needs a container behind it. */
 .header .desktopCta {
-  box-shadow: 0 6px 22px -6px var(--color-lac-glow);
+  box-shadow: 0 6px 22px -6px var(--color-accent-glow);
 }

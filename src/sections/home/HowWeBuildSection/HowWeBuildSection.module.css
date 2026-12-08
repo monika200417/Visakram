@@ -7,7 +7,7 @@
  * inside it).
  */
 .section {
-  background: linear-gradient(180deg, var(--color-blush), var(--color-paper));
+  background: linear-gradient(180deg, var(--color-wash), var(--color-paper));
   padding-block: var(--space-9);
   border-top: 1px solid var(--color-border);
   /* the cards start piled and fanned, and that pile pokes past the page edge: clip it so the page never scrolls sideways */
@@ -44,15 +44,15 @@
   grid-template-rows: 1fr 1fr; /* the picture is the top half, the text the bottom half */
   min-height: 24rem;
   overflow: hidden;
-  border: 1px solid rgb(46 43 40 / 10%);
+  border: 1px solid rgb(27 35 81 / 10%);
   border-radius: var(--radius-md);
   background:
-    radial-gradient(120% 90% at 100% 0%, rgb(205 191 166 / 38%) 0%, transparent 58%),
-    linear-gradient(165deg, #fff 0%, var(--color-white) 60%, #f6eddc 100%);
+    radial-gradient(120% 90% at 100% 0%, rgb(154 170 217 / 38%) 0%, transparent 58%),
+    linear-gradient(165deg, #fff 0%, var(--color-white) 60%, #e2eaf0 100%);
   box-shadow:
     inset 0 1px 0 #fff,
-    0 1px 2px rgb(46 43 40 / 6%),
-    0 22px 44px -28px rgb(46 43 40 / 40%);
+    0 1px 2px rgb(27 35 81 / 6%),
+    0 22px 44px -28px rgb(27 35 81 / 40%);
   transition:
     transform 520ms var(--ease-enter),
     box-shadow 520ms var(--ease-standard),
@@ -67,18 +67,18 @@
   z-index: 2;
   width: 3.25rem;
   height: 3px;
-  background: linear-gradient(90deg, var(--color-lac), var(--color-lac-hot));
+  background: linear-gradient(90deg, var(--color-accent), var(--color-accent-strong));
   transition: width 640ms var(--ease-enter);
 }
 
 .card:hover {
   transform: translateY(-8px);
-  border-color: rgb(196 68 31 / 40%);
+  border-color: rgb(27 35 81 / 40%);
   box-shadow:
     inset 0 1px 0 #fff,
-    0 2px 4px rgb(46 43 40 / 8%),
-    0 34px 56px -28px rgb(46 43 40 / 50%),
-    0 0 0 4px rgb(196 68 31 / 7%);
+    0 2px 4px rgb(27 35 81 / 8%),
+    0 34px 56px -28px rgb(27 35 81 / 50%),
+    0 0 0 4px rgb(27 35 81 / 7%);
 }
 
 .card:hover::before {
@@ -124,11 +124,11 @@
   width: 3.25rem;
   height: 3.25rem;
   border-radius: 50%;
-  background: linear-gradient(145deg, #3d3935 0%, var(--color-ink) 100%);
-  color: var(--color-sandalwood);
+  background: linear-gradient(145deg, #1e3563 0%, var(--color-ink) 100%);
+  color: var(--color-on-dark);
   box-shadow:
-    0 0 0 4px rgb(46 43 40 / 6%),
-    0 10px 22px -10px rgb(46 43 40 / 55%);
+    0 0 0 4px rgb(27 35 81 / 6%),
+    0 10px 22px -10px rgb(27 35 81 / 55%);
   transition:
     background 420ms var(--ease-standard),
     color 420ms var(--ease-standard),
@@ -144,11 +144,11 @@
 }
 
 .card:hover .icon {
-  background: linear-gradient(145deg, var(--color-lac-hot) 0%, var(--color-lac) 100%);
+  background: linear-gradient(145deg, var(--color-accent-strong) 0%, var(--color-accent) 100%);
   color: #fff;
   box-shadow:
-    0 0 0 4px rgb(196 68 31 / 14%),
-    0 12px 26px -10px rgb(196 68 31 / 70%);
+    0 0 0 4px rgb(27 35 81 / 14%),
+    0 12px 26px -10px rgb(27 35 81 / 70%);
   transform: rotate(-6deg) scale(1.06);
 }
 

@@ -1,5 +1,5 @@
 .section {
-  background: linear-gradient(180deg, var(--color-paper), #ece0c8);
+  background: linear-gradient(180deg, var(--color-paper), #d0dce4);
   padding-block: var(--space-9);
   border-top: 1px solid var(--color-border);
 }
