@@ -1,5 +1,13 @@
 # Brand source files (client-supplied, unmodified)
 
+## Current logo (new brand guide)
+
+The site now uses the monogram logo from the Visakram Builders brand guide:
+`visakram-horizontal-navy.png`, `visakram-horizontal-white.png` and the two `visakram-mark-*.png`
+files in `public/assets/brand/`, plus the browser icons in `public/`. They were cut from the supplied
+logo PDF, which holds raster images; ask the designer for SVG files and swap them in. Everything below
+describes the previous logo, whose originals are kept here for reference.
+
 These are exactly as received from the client. They are kept here — outside `public/` —
 so they are never bundled into the production build (docs/CLAUDE.md §30: "preserve original
 files outside production if needed").

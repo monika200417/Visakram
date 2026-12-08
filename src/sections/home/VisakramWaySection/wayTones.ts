@@ -6,18 +6,18 @@ type Stops = readonly [string, string]
 type Tone = { top: Stops; l: Stops; r: Stops; opacity?: number }
 
 export const tones: Record<WayTone, Tone> = {
-  concrete: { top: ['#b9b3a5', '#8d887c'], l: ['#54524c', '#33322e'], r: ['#a8a090', '#79746a'] },
-  stone: { top: ['#ddd4c1', '#c0b7a4'], l: ['#9d9587', '#7a7367'], r: ['#d6cdbb', '#ada594'] },
-  dark: { top: ['#3d3c37', '#282723'], l: ['#1d1c19', '#121210'], r: ['#34312c', '#211f1c'] },
+  concrete: { top: ['#aab0b5', '#7f818a'], l: ['#4d4f53', '#2f3032'], r: ['#9498a4', '#6c6f77'] },
+  stone: { top: ['#c7d0d7', '#aab3ba'], l: ['#8a8e9a', '#6a6d77'], r: ['#c1cad0', '#989ca9'] },
+  dark: { top: ['#38393c', '#242527'], l: ['#1a1a1c', '#101112'], r: ['#2d2f33', '#1d1e20'] },
   glass: {
-    top: ['#9bb3ae', '#4a6360'],
-    l: ['#1f2a28', '#181614'],
+    top: ['#9bb3ae', '#1e3563'],
+    l: ['#1f2a28', '#151517'],
     r: ['#3a4f4c', '#a9c0bb'],
     opacity: 0.78,
   },
-  timber: { top: ['#94603c', '#744a2b'], l: ['#5e3c25', '#44291a'], r: ['#a86f45', '#80502f'] },
-  foam: { top: ['#f1e8d6', '#d6c7a8'], l: ['#9a8d72', '#6f634c'], r: ['#e8dcc8', '#bfae8d'] },
-  gold: { top: ['#c4441f', '#c4441f'], l: ['#8a2f14', '#5a1c0b'], r: ['#c4441f', '#c4441f'] },
+  timber: { top: ['#495887', '#364269'], l: ['#2e3755', '#20273e'], r: ['#546499', '#3b4874'] },
+  foam: { top: ['#dce5eb', '#b2c1cc'], l: ['#787f94', '#51576a'], r: ['#dee9ed', '#98a8b4'] },
+  gold: { top: ['#1b2351', '#1b2351'], l: ['#263978', '#17244e'], r: ['#1b2351', '#1b2351'] },
 }
 
 export const faceDir = {

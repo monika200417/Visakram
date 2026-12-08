@@ -10,7 +10,7 @@ import {
 import styles from './VisakramWordmark.module.css'
 
 /**
- * The VISAKRAM wordmark: solid Lac Red letters with a city skyline cut out of their lower edge.
+ * The VISAKRAM wordmark: solid navy letters with a city skyline cut out of their lower edge.
  *
  * The buildings are not drawn. The skyline is the black part of an SVG mask over the letters, so
  * wherever a building stands the colour is removed and whatever is behind the wordmark (a photograph,
@@ -122,7 +122,7 @@ export function VisakramWordmark({
             .join(' ')}
           style={{ animationDelay: `${dropDelay + i * dropStep}s` }}
         >
-          <path d={d} fill="var(--color-lac)" mask={`url(#${uid}-cut)`} />
+          <path d={d} fill="var(--color-navy)" mask={`url(#${uid}-cut)`} />
         </g>
       ))}
     </svg>

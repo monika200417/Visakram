@@ -2,7 +2,7 @@
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  background: linear-gradient(180deg, var(--color-blush), var(--color-paper));
+  background: linear-gradient(180deg, var(--color-wash), var(--color-paper));
   padding-block: var(--space-9);
   border-top: 1px solid var(--color-border);
 }
@@ -27,7 +27,7 @@
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(90deg, transparent 20%, rgb(244 236 220 / 55%) 100%);
+  background: linear-gradient(90deg, transparent 20%, rgb(243 247 248 / 55%) 100%);
   pointer-events: none;
 }
 
@@ -110,6 +110,6 @@
   }
 
   .section::after {
-    background: linear-gradient(180deg, rgb(244 236 220 / 35%), rgb(244 236 220 / 60%));
+    background: linear-gradient(180deg, rgb(243 247 248 / 35%), rgb(243 247 248 / 60%));
   }
 }

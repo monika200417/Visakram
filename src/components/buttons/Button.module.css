@@ -35,14 +35,14 @@
   color: var(--color-on-accent);
   border-color: var(--color-accent);
   box-shadow:
-    0 0 0 0 var(--color-lac-glow),
-    0 4px 18px -6px var(--color-lac-glow);
+    0 0 0 0 var(--color-accent-glow),
+    0 4px 18px -6px var(--color-accent-glow);
 }
 
 .primary:hover:not(:disabled) {
-  background: var(--color-lac-hot);
-  border-color: var(--color-lac-hot);
-  box-shadow: 0 0 22px 2px var(--color-lac-glow);
+  background: var(--color-accent-strong);
+  border-color: var(--color-accent-strong);
+  box-shadow: 0 0 22px 2px var(--color-accent-glow);
 }
 
 .secondary {

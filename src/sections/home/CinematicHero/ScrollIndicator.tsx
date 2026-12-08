@@ -13,7 +13,7 @@ export function ScrollIndicator() {
         <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
           <path
             d="M2 4l4 4 4-4"
-            stroke="rgba(232,220,200,0.75)"
+            stroke="rgba(222,233,237,0.75)"
             strokeWidth="1.4"
             strokeLinecap="round"
             strokeLinejoin="round"

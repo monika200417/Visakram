@@ -74,7 +74,7 @@ small,
 
 .text-mono-label {
   /* gold-toned by default; sections set their own colour where the ground needs a different one */
-  color: var(--color-bay);
+  color: var(--color-label);
   font-family: var(--font-mono);
   font-size: var(--text-mono-label);
   letter-spacing: var(--tracking-label);

@@ -4,55 +4,54 @@
  * Components must reference these variables rather than hardcoding values.
  */
 :root {
-  /* --- Color: core palette — Visakram brand guidelines 2026, palette option 1 --- */
-  /* Sandalwood is the ground and the type on dark; Khondalite is the ink and the dark sections;
-     Bay Slate is the secondary (small labels, the far skyline); Lac Red is the one accent,
-     rationed — never dominant. */
-  --color-ink: #2e2b28; /* Khondalite */
-  --color-charcoal: #3d3935;
-  --color-paper: #f4ecdc;
-  --color-white: #fbf7ee;
-  --color-stone: #e8dcc8; /* Sandalwood: light type on the dark sections */
-  --color-muted: #6b6258;
-  /* Lac Red is the one Visakram orange, used everywhere orange appears (fills, rules, glows, borders and
-     small text). It has no lighter or deeper variants: --color-lac-hot and --color-lac-deep are aliases of it. */
-  --color-lac: #c4441f;
-  --color-lac-hot: var(--color-lac); /* one orange: no lighter shade */
-  --color-lac-glow: rgb(196 68 31 / 45%);
-  --color-lac-deep: var(--color-lac); /* one orange: no deeper shade */
-  --color-blush: #efe3cf;
-  --color-peach: #e8dcc8;
-  /* Sandalwood: type on the dark sections... */
-  --color-sandalwood: #e8dcc8;
-  /* ...and its dimmer shade, for hairlines and fine accents on dark. */
-  --color-sandalwood-dim: #cdbfa6;
-  /* Bay Slate: small labels and rules on the light pages. */
-  --color-bay: #4a6360;
+  /* --- Color: core palette, from the Visakram Builders brand guide --- */
+  /* primary */
+  --color-navy: #1b2351;
+  --color-charcoal: #33373a;
+  --color-pale-blue-grey: #dee9ed;
+  /* secondary */
+  --color-deep-blue: #1e3563;
+  --color-periwinkle: #9aaad9;
+  --color-light-grey: #dbdbdb;
+
+  /* navy is the ink: headings and the dark sections */
+  --color-ink: var(--color-navy);
+  /* the light ground is a tint of pale blue-grey; white is for surfaces */
+  --color-paper: #f3f7f8;
+  --color-white: #ffffff;
+  --color-wash: #e8f0f3;
+  --color-muted: #5b646c;
+  /* type on the dark sections, and its quieter shade */
+  --color-on-dark: var(--color-pale-blue-grey);
+  --color-on-dark-muted: var(--color-periwinkle);
+  /* small labels and rules on the light pages */
+  --color-label: var(--color-deep-blue);
 
   /* --- Color: light experience (default) --- */
   --color-bg: var(--color-paper);
   --color-surface: var(--color-white);
-  --color-text: var(--color-ink);
-  /* Display type (headings) on the light pages is Khondalite. */
-  --color-heading: var(--color-ink);
+  --color-text: var(--color-charcoal);
+  --color-heading: var(--color-navy);
   --color-text-muted: var(--color-muted);
-  --color-border: rgb(46 43 40 / 18%);
-  --color-accent: var(--color-lac);
-  --color-accent-strong: var(--color-lac-deep);
-  /* light type on Lac Red */
-  --color-on-accent: #fffaf0;
+  --color-border: rgb(27 35 81 / 18%);
+  --color-accent: var(--color-navy);
+  --color-accent-strong: var(--color-deep-blue);
+  --color-accent-glow: rgb(27 35 81 / 40%);
+  --color-on-accent: var(--color-white);
 
   /* --- Color: dark experience (opt-in via [data-theme="dark"]) --- */
-  --color-bg-dark: var(--color-ink);
-  --color-surface-dark: var(--color-charcoal);
-  --color-text-dark: var(--color-paper);
-  --color-text-muted-dark: #cdbfa6;
-  --color-border-dark: rgb(205 191 166 / 30%);
+  --color-bg-dark: var(--color-navy);
+  --color-surface-dark: var(--color-deep-blue);
+  --color-text-dark: var(--color-white);
+  --color-text-muted-dark: var(--color-periwinkle);
+  --color-border-dark: rgb(154 170 217 / 30%);
 
   /* --- Typography --- */
-  --font-display: 'Josefin Sans', 'Century Gothic', 'Avenir Next', sans-serif;
-  --font-body: 'Josefin Sans', 'Century Gothic', 'Avenir Next', system-ui, sans-serif;
-  --font-mono: 'Josefin Sans', 'Century Gothic', 'Avenir Next', system-ui, sans-serif;
+  /* The brand typeface is Codec Pro, which needs a commercial licence before its files can ship.
+     Outfit, a close free geometric sans, stands in. Loaded in index.html. */
+  --font-display: 'Outfit', 'Century Gothic', 'Avenir Next', system-ui, sans-serif;
+  --font-body: 'Outfit', 'Century Gothic', 'Avenir Next', system-ui, sans-serif;
+  --font-mono: 'Outfit', 'Century Gothic', 'Avenir Next', system-ui, sans-serif;
 
   /* Fluid type scale: desktop values from DESIGN-SYSTEM.md §4, scaled down for mobile. */
   --text-display-xl: clamp(2.75rem, 1.6rem + 5.5vw, 8rem);

@@ -4,6 +4,7 @@ import { Button } from '../buttons/Button'
 import { primaryCta, primaryNavigation } from '../../data/navigation'
 import { MobileNav } from './MobileNav'
 import { HERO_STATE_EVENT } from '../../sections/home/EagleHero/useScrollDive'
+import { scrollToPageTop } from '../../utils/scrollToPageTop'
 import styles from './Header.module.css'
 
 /**
@@ -63,21 +64,30 @@ export function Header() {
       data-menu-open={mobileOpen || undefined}
     >
       <div className={`container ${styles.bar}`}>
-        <Link to="/" className={styles.brand} aria-label="Visakram Builders — home">
+        <Link
+          to="/"
+          className={styles.brand}
+          aria-label="Visakram Builders — home"
+          onClick={(event) => {
+            scrollToPageTop(event)
+            // on the home page the route does not change, so the open phone menu would stay open
+            setMobileOpen(false)
+          }}
+        >
           <span className={styles.mark}>
             <img
-              src="/assets/brand/visakram-builders-white.svg"
+              src="/assets/brand/visakram-horizontal-white.png"
               alt="Visakram Builders"
-              className={styles.markGold}
-              width={1304}
-              height={581}
+              className={styles.markLight}
+              width={917}
+              height={220}
             />
             <img
-              src="/assets/brand/visakram-logo-dark.svg"
+              src="/assets/brand/visakram-horizontal-navy.png"
               alt=""
               className={styles.markDark}
-              width={1323}
-              height={594}
+              width={917}
+              height={220}
             />
           </span>
         </Link>

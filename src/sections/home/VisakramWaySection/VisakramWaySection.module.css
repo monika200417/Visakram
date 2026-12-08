@@ -38,7 +38,7 @@
 }
 
 .item {
-  border-top: 1px solid rgb(46 43 40 / 18%);
+  border-top: 1px solid rgb(27 35 81 / 18%);
   padding-top: var(--space-6);
 }
 
@@ -48,7 +48,7 @@
 }
 
 .itemIndex {
-  color: var(--color-lac);
+  color: var(--color-accent);
 }
 
 .itemTitle {
@@ -104,16 +104,16 @@
         90deg,
         var(--color-paper) 0%,
         var(--color-paper) 16%,
-        rgb(244 236 220 / 86%) 30%,
-        rgb(244 236 220 / 40%) 44%,
+        rgb(243 247 248 / 86%) 30%,
+        rgb(243 247 248 / 40%) 44%,
         transparent 58%
       ),
       linear-gradient(
         180deg,
-        rgb(244 236 220 / 70%) 0%,
+        rgb(243 247 248 / 70%) 0%,
         transparent 16%,
         transparent 80%,
-        rgb(244 236 220 / 60%) 100%
+        rgb(243 247 248 / 60%) 100%
       );
   }
 
@@ -171,7 +171,7 @@
 
   .stageNo {
     margin-right: var(--space-2);
-    color: var(--color-lac);
+    color: var(--color-accent);
   }
 
   .container {
@@ -215,7 +215,7 @@
     height: 1px;
     flex: 1;
     max-width: 2.5rem;
-    background: linear-gradient(90deg, transparent, var(--color-lac));
+    background: linear-gradient(90deg, transparent, var(--color-accent));
   }
 
   .heading::after {
@@ -226,7 +226,7 @@
     margin: 0;
     font-size: var(--text-small);
     letter-spacing: 0.06em;
-    color: rgb(46 43 40 / 65%);
+    color: rgb(27 35 81 / 65%);
   }
 
   .list {
@@ -258,7 +258,7 @@
   }
 
   .itemIndex {
-    color: var(--color-lac);
+    color: var(--color-accent);
     font-size: var(--text-small);
     letter-spacing: 0.3em;
   }
@@ -272,7 +272,7 @@
     font-size: clamp(2.5rem, 1rem + 4vw, 5rem);
     line-height: 1.02;
     letter-spacing: 0.01em;
-    background: linear-gradient(180deg, #2e2b28 0%, #3d3935 55%, #6b6258 100%);
+    background: linear-gradient(180deg, #1b2351 0%, #1e3563 55%, #5b5e68 100%);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
@@ -283,7 +283,7 @@
     max-width: 30ch;
     font-size: var(--text-body-l);
     line-height: 1.6;
-    color: rgb(46 43 40 / 86%);
+    color: rgb(27 35 81 / 86%);
   }
 
   .meta {
@@ -310,17 +310,17 @@
 
   .navItem[data-active='true'] {
     opacity: 1;
-    color: var(--color-lac);
+    color: var(--color-accent);
   }
 
   .track {
     height: 1px;
-    background: rgb(46 43 40 / 18%);
+    background: rgb(27 35 81 / 18%);
   }
 
   .fill {
     height: 100%;
-    background: var(--color-lac);
+    background: var(--color-accent);
     transform: scaleX(0);
     transform-origin: left center;
   }

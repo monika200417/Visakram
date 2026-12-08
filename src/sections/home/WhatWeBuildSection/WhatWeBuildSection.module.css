@@ -6,7 +6,7 @@
  * below; on hover a card lifts, its picture grows and the arrow runs ahead.
  */
 .section {
-  background: linear-gradient(180deg, var(--color-blush), var(--color-paper));
+  background: linear-gradient(180deg, var(--color-wash), var(--color-paper));
   padding-block: var(--space-9);
   border-top: 1px solid var(--color-border);
   overflow: hidden;
@@ -39,7 +39,7 @@
   width: 3rem;
   height: 3rem;
   padding: 0;
-  border: 1px solid rgb(46 43 40 / 28%);
+  border: 1px solid rgb(27 35 81 / 28%);
   border-radius: 50%;
   background: transparent;
   color: var(--color-ink);
@@ -67,8 +67,8 @@
 }
 
 .button:hover {
-  background: var(--color-lac);
-  border-color: var(--color-lac);
+  background: var(--color-accent);
+  border-color: var(--color-accent);
   color: #fff;
 }
 
@@ -150,13 +150,13 @@
   overflow: hidden;
   text-decoration: none;
   color: inherit;
-  border: 1px solid rgb(46 43 40 / 10%);
+  border: 1px solid rgb(27 35 81 / 10%);
   border-radius: var(--radius-md);
-  background: linear-gradient(165deg, #fff 0%, var(--color-white) 60%, #f6eddc 100%);
+  background: linear-gradient(165deg, #fff 0%, var(--color-white) 60%, #e2eaf0 100%);
   box-shadow:
     inset 0 1px 0 #fff,
-    0 1px 2px rgb(46 43 40 / 6%),
-    0 22px 44px -28px rgb(46 43 40 / 40%);
+    0 1px 2px rgb(27 35 81 / 6%),
+    0 22px 44px -28px rgb(27 35 81 / 40%);
   transition:
     transform 520ms var(--ease-enter),
     box-shadow 520ms var(--ease-standard),
@@ -171,19 +171,19 @@
   z-index: 3;
   width: 3.25rem;
   height: 3px;
-  background: linear-gradient(90deg, var(--color-lac), var(--color-lac-hot));
+  background: linear-gradient(90deg, var(--color-accent), var(--color-accent-strong));
   transition: width 640ms var(--ease-enter);
 }
 
 .link:hover,
 .link:focus-visible {
   transform: translateY(-8px);
-  border-color: rgb(196 68 31 / 40%);
+  border-color: rgb(27 35 81 / 40%);
   box-shadow:
     inset 0 1px 0 #fff,
-    0 2px 4px rgb(46 43 40 / 8%),
-    0 34px 56px -28px rgb(46 43 40 / 50%),
-    0 0 0 4px rgb(196 68 31 / 7%);
+    0 2px 4px rgb(27 35 81 / 8%),
+    0 34px 56px -28px rgb(27 35 81 / 50%),
+    0 0 0 4px rgb(27 35 81 / 7%);
 }
 
 .link:hover::before,
@@ -195,7 +195,7 @@
   position: relative;
   overflow: hidden;
   aspect-ratio: 4 / 3;
-  background: var(--color-stone);
+  background: var(--color-pale-blue-grey);
 }
 
 .imageInner {
@@ -217,7 +217,7 @@
   bottom: var(--space-4);
   padding: 0.35rem 0.7rem;
   background: var(--color-ink);
-  color: var(--color-sandalwood);
+  color: var(--color-on-dark);
 }
 
 .text {
@@ -254,7 +254,7 @@
   padding-top: var(--space-3);
   font-family: var(--font-mono);
   font-size: var(--text-h3);
-  color: var(--color-lac);
+  color: var(--color-accent);
   transition: transform var(--motion-ui) var(--ease-standard);
 }
 

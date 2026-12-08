@@ -5,11 +5,20 @@ import { MemoryRouter } from 'react-router-dom'
 import { describe, expect, it } from 'vitest'
 import { App } from '../../src/app/App'
 import { clientTestimonials, initialsOf } from '../../src/data/clientTestimonials'
+import { TestimonialsSection } from '../../src/sections/home/TestimonialsSection/TestimonialsSection'
 
 function renderHome() {
   return render(
     <MemoryRouter initialEntries={['/']}>
       <App />
+    </MemoryRouter>,
+  )
+}
+
+function renderSection() {
+  return render(
+    <MemoryRouter>
+      <TestimonialsSection />
     </MemoryRouter>,
   )
 }
@@ -56,9 +65,20 @@ describe('testimonials data (preview content)', () => {
   })
 })
 
-describe('homepage — testimonials section', () => {
+describe('homepage, while the reviews are samples', () => {
+  it('shows no testimonials section and none of the invented reviews', () => {
+    const { container } = renderHome()
+    expect(screen.queryByRole('heading', { name: 'What our clients say.' })).not.toBeInTheDocument()
+    for (const item of clientTestimonials) {
+      expect(container.textContent).not.toContain(item.headline)
+      expect(container.textContent).not.toContain(item.feedback)
+    }
+  })
+})
+
+describe('testimonials section', () => {
   it('renders the heading, a sub-caption and every card with its details', () => {
-    renderHome()
+    renderSection()
     const section = getSection()
     const scoped = within(section)
     expect(scoped.getByText(/words from the families and owners/i)).toBeInTheDocument()
@@ -85,7 +105,7 @@ describe('homepage — testimonials section', () => {
   })
 
   it('labels the carousel and its controls for assistive tech', () => {
-    renderHome()
+    renderSection()
     const section = getSection()
     const scoped = within(section)
     const region = scoped.getByRole('region', { name: 'Client testimonials' })
@@ -99,7 +119,7 @@ describe('homepage — testimonials section', () => {
   })
 
   it('lets the visitor stop and restart the auto-scroll with a button', () => {
-    renderHome()
+    renderSection()
     const scoped = within(getSection())
     fireEvent.click(scoped.getByRole('button', { name: 'Pause testimonials auto-scroll' }))
     const play = scoped.getByRole('button', { name: 'Play testimonials auto-scroll' })
@@ -111,14 +131,14 @@ describe('homepage — testimonials section', () => {
   })
 
   it('steps with the arrows without throwing', () => {
-    renderHome()
+    renderSection()
     const scoped = within(getSection())
     fireEvent.click(scoped.getByRole('button', { name: 'Next testimonial' }))
     fireEvent.click(scoped.getByRole('button', { name: 'Previous testimonial' }))
   })
 
   it('shows no visible preview note, and marks the sample content data-preview for audit', () => {
-    renderHome()
+    renderSection()
     const section = getSection()
     expect(
       within(section).queryByText(/sample reviews and stock photographs/i),

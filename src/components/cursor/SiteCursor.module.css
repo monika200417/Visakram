@@ -42,8 +42,8 @@
   margin: -17px 0 0 -17px;
   border: 2px solid #fff;
   box-shadow:
-    0 0 0 1px rgb(24 20 14 / 40%),
-    inset 0 0 0 1px rgb(24 20 14 / 28%);
+    0 0 0 1px rgb(16 17 22 / 40%),
+    inset 0 0 0 1px rgb(16 17 22 / 28%);
 }
 
 /* the dot sits exactly on the pointer */
@@ -52,8 +52,8 @@
   height: 8px;
   margin: -4px 0 0 -4px;
   border: 1.5px solid #fff;
-  background: #d4af37;
-  box-shadow: 0 0 0 1px rgb(24 20 14 / 40%);
+  background: #4f68bc;
+  box-shadow: 0 0 0 1px rgb(16 17 22 / 40%);
 }
 
 [data-seen='true'] > .ring,

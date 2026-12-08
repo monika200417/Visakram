@@ -94,8 +94,8 @@ function Card({
  * motion lives in useMarquee as direct transform writes, so scrolling and drifting never
  * re-render React. Reduced motion stops the drift (the arrows still step).
  *
- * The content is PREVIEW content (data/clientTestimonials.ts), flagged on the page and with
- * `data-dev-placeholder` so it is easy to find and replace before launch.
+ * The content is PREVIEW content (data/clientTestimonials.ts), so the homepage does not render this
+ * section until real client feedback replaces it.
  */
 export function TestimonialsSection() {
   const revealRef = useRef<HTMLDivElement>(null)
